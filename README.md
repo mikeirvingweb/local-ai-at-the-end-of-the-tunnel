@@ -28,6 +28,10 @@ Bringing everything together, we'll take our (minimal) Console App code, bake it
 
 ## Recorded Versions  
 
+🍿 From Nov 21st 2026 @ **Northern Ireland Developer Conference** - [YouTube](https://www.youtube.com/watch?v=cjiqE4QembM)  
+
+[![Northern Ireland Developer Conference: Local AI at the End of the Tunnel](local-ai-at-the-end-of-the-tunnel-nidc-youtube.jpg)](https://www.youtube.com/watch?v=cjiqE4QembM)  
+
 🍿 From Sep 15th 2026 @ **Manchester Statistical Society** - [YouTube](https://www.youtube.com/watch?v=YU-tpGo0bmo&t=3s)  
 
 [![Manchester Statistical Society: Local AI at the End of the Tunnel](local-ai-at-the-end-of-the-tunnel-manchester-statistical-society-youtube.jpg)](https://www.youtube.com/watch?v=YU-tpGo0bmo&t=3s)  
